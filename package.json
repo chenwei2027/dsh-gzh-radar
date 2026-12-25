@@ -1,0 +1,59 @@
+{
+  "name": "dsh-gzh-radar",
+  "version": "0.1.0",
+  "private": true,
+  "description": "公众号雷达 · 抓公众号与今日头条爆款，按关键词追垂类；用本地风格卡片与技能库，一键把选题写成稿件。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.png",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "data-defaults.js",
+    "client.js",
+    "build.mjs",
+    "cordis.patch.yml",
+    "icon.png",
+    "locale",
+    "README.md",
+    "LICENSE",
+    "screenshots.json",
+    "docs",
+    "examples",
+    "src"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "wechat",
+    "official-account",
+    "content-creation",
+    "tophub",
+    "toutiao"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chenwei2027/dsh-gzh-radar.git"
+  },
+  "homepage": "https://github.com/chenwei2027/dsh-gzh-radar#readme",
+  "bugs": {
+    "url": "https://github.com/chenwei2027/dsh-gzh-radar/issues"
+  }
+}

@@ -1,0 +1,7 @@
+url: https://github.com/chenwei2027/dsh-gzh-radar
+name: chenwei2027/dsh-gzh-radar
+category: workflow
+description:
+  en: "WeChat public-account and Toutiao trend radar that finds hot topics by keyword and drafts articles with local style cards and skill libraries."
+  zh: "抓取微信公众号和今日头条热榜、按关键词追踪垂类爆款，并用本地风格卡片与技能库一键生成稿件。"
+icon: https://raw.githubusercontent.com/chenwei2027/dsh-gzh-radar/main/icon.png
