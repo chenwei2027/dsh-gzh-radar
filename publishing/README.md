@@ -11,8 +11,10 @@
 - 已有 README、`icon.png`（256×256 位图）、7 张界面截图和 `screenshots.json`。
 - 已有 `license: MIT` 和 `LICENSE`。
 - 已有公开 GitHub 仓库：<https://github.com/chenwei2027/dsh-gzh-radar>（2026-12-25 建立），仓库年龄在 2026-12-26 后满足收录要求。
-- **还没做**：npm 发布；向 `awesome-dsh-plugin` 提交收录 PR。
-- 本机未安装 git，本地目录不是 Git 仓库；日常更新可用 GitHub 网页，或安装 git / GitHub CLI 后推送。
+- 2026-12-29 已向 `awesome-dsh-plugin` 提交收录 PR：[awesome-dsh-plugin#28007](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/28007)。当前等待维护者批准运行自动检查并审核；**合并后**才会出现在插件市场，届时刷新插件市场或重启 DSH 即可搜到。
+- 2026-12-29 已把 7 张截图中的侧栏工作区和本地路径打码，并用无历史的新提交重传（`v0.2.0` 标签已重指向）；旧截图不再被 `main` / tag 引用。
+- **还没做**：npm 发布。
+- 本机未安装 git，本地目录不是 Git 仓库；日常更新可用 GitHub 网页、GitHub API，或安装 git / GitHub CLI 后推送。
 
 ## 1. 建公开 GitHub 仓库
 
@@ -35,7 +37,9 @@
 4. 发布后确认 `https://registry.npmjs.org/dsh-gzh-radar` 的 `dist-tags.latest` 等于你发布的版本，且 `dist.tarball` 能下载。新包刚发时可能短暂不可安装；24 小时内装指定版本要写 `@版本号`。
 5. 市场通过 `package.json` 的 `repository` 字段把 npm 包和 GitHub 仓库关联起来，不需要在 YAML 里写 npm 字段。
 
-## 3. 提交收录 PR
+## 3. 提交收录 PR（已于 2026-12-29 提交）
+
+已提交：<https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/28007>（只新增 `data/plugins/chenwei2027__dsh-gzh-radar.yml`，改动 1 个文件）。维护者批准工作流后自动检查才会运行，合并前耐心等待即可。步骤如下，供以后更新条目时参考：
 
 1. Fork [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)。
 2. 在 `data/plugins/` 新增一个文件，文件名必须是 `chenwei2027__dsh-gzh-radar.yml`。内容直接使用 [`awesome-dsh-plugin-entry.example.yml`](awesome-dsh-plugin-entry.example.yml)。
